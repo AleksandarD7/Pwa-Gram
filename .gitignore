@@ -1,0 +1,4 @@
+.idea
+node_modules
+.firebase/
+functions/pwagram-fb-key.json
